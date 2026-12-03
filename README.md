@@ -1,7 +1,7 @@
 # AXIOM INFOTECH
 ### Building Digital Solutions. Empowering Businesses.
 
-Welcome to **Axiom Infotech** — a technology company focused on building modern digital solutions that help businesses operate smarter, grow faster, and deliver better customer experiences.
+Welcome to **Axiom Infotech** a technology company focused on building modern digital solutions that help businesses operate smarter, grow faster, and deliver better customer experiences.
 
 🌐 [Visit Our Website](https://axiom-infotech.com/)
 
